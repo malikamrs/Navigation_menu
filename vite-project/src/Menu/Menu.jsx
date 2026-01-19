@@ -4,31 +4,27 @@ export function Menu() {
     return (
         <nav className="menu">
             <NavLink
-                className="menu__item"
-                activeClassName="menu__item-active"
-                exact
                 to="/"
+                end
+                className={({ isActive }) => `menu__item ${isActive ? 'menu__item-active' : ''}`}
             >
                 Главная
             </NavLink>
             <NavLink
-                className="menu__item"
-                activeClassName="menu__item-active"
                 to="/drift"
+                className={({ isActive }) => `menu__item ${isActive ? 'menu__item-active' : ''}`}
             >
                 Дрифт-такси
             </NavLink>
             <NavLink
-                className="menu__item"
-                activeClassName="menu__item-active"
                 to="/timeattack"
+                className={({ isActive }) => `menu__item ${isActive ? 'menu__item-active' : ''}`}
             >
                 Time Attack
             </NavLink>
             <NavLink
-                className="menu__item"
-                activeClassName="menu__item-active"
                 to="/forza"
+                className={({ isActive }) => `menu__item ${isActive ? 'menu__item-active' : ''}`}
             >
                 Forza Karting
             </NavLink>
